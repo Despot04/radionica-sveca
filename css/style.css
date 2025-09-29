@@ -1,0 +1,108 @@
+
+:root {
+  --plava: #0055a4;
+  --tamno-plava: #003366;
+  --svetlo-siva: #f8f8f8;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: var(--svetlo-siva);
+  color: #333;
+}
+
+/* HEADER */
+.glavni-header {
+  background: var(--plava);
+  color: #fff;
+  padding-bottom: 10px;
+}
+.gornja-traka {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+.gornja-traka .logo {
+  height: 60px;
+  margin-right: 15px;
+}
+.naziv-sajta {
+  font-size: 1.6em;
+  margin: 0;
+}
+
+/* NAVIGACIJA */
+.glavni-meni {
+  background: var(--tamno-plava);
+}
+.glavni-meni ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+.glavni-meni li { margin: 0; }
+.glavni-meni a {
+  color: #fff;
+  padding: 12px 20px;
+  display: block;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.glavni-meni a:hover,
+.glavni-meni a.active {
+  background: #004080;
+}
+
+/* SADRŽAJ */
+main {
+  flex: 1;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+h2, h3 {
+  color: var(--tamno-plava);
+}
+ul {
+  padding-left: 20px;
+}
+
+/* GALERIJA */
+.galerija {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.galerija img {
+  width: 280px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* CITAT */
+.citat {
+  font-style: italic;
+  text-align: center;
+  margin: 20px 0;
+  color: var(--tamno-plava);
+}
+
+/* FOOTER – sticky */
+footer {
+  text-align: center;
+  background: var(--plava);
+  color: #fff;
+  padding: 15px;
+  margin-top: auto;
+}
